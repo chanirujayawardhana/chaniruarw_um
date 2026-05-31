@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coming Back Soon</title>
+    <!-- FontAwesome for Social Icons & Submit Arrow -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts for clean typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Inter', sans-serif;
+        }
+
+        body, html {
+            height: 100%;
+            width: 100%;
+            overflow-x: hidden;
+        }
+
+        /* Container Split Layout */
+        .container {
+            display: flex;
+            height: 100vh;
+            width: 100vw;
+        }
+
+        /* Left Content Section */
+        .left-section {
+            flex: 1;
+            background-color: #ffffff;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 40px;
+            text-align: center;
+        }
+
+        .content-wrapper {
+            max-width: 460px;
+            width: 100%;
+        }
+
+        h1 {
+            color: #1e293b;
+            font-size: 2.2rem;
+            font-weight: 700;
+            margin-bottom: 16px;
+        }
+
+        .description {
+            color: #64748b;
+            font-size: 1.05rem;
+            line-height: 1.6;
+            margin-bottom: 40px;
+        }
+
+        .form-title {
+            color: #64748b;
+            font-size: 1rem;
+            font-weight: 500;
+            margin-bottom: 16px;
+        }
+
+        /* Email Input Field Box */
+        .email-form {
+            position: relative;
+            width: 100%;
+            margin-bottom: 60px;
+        }
+
+        .email-form input[type="email"] {
+            width: 100%;
+            padding: 16px 50px 16px 20px;
+            border: 1px solid #cbd5e1;
+            border-radius: 8px;
+            font-size: 1rem;
+            color: #334155;
+            outline: none;
+            transition: border-color 0.2s;
+        }
+
+        .email-form input[type="email"]:focus {
+            border-color: #6366f1;
+        }
+
+        .email-form input[type="email"]::placeholder {
+            color: #94a3b8;
+        }
+
+        .email-form button {
+            position: absolute;
+            right: 16px;
+            top: 50%;
+            transform: translateY(-50%);
+            background: none;
+            border: none;
+            color: #6366f1;
+            font-size: 1.2rem;
+            cursor: pointer;
+            transition: color 0.2s;
+        }
+
+        .email-form button:hover {
+            color: #4f46e5;
+        }
+
+        /* Social Media Section */
+        .social-title {
+            color: #1e293b;
+            font-size: 1rem;
+            font-weight: 700;
+            margin-bottom: 16px;
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 12px;
+            justify-content: center;
+        }
+
+        .social-icons a {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 40px;
+            height: 40px;
+            background-color: #6366f1;
+            color: white;
+            border-radius: 50%;
+            text-decoration: none;
+            font-size: 1rem;
+            transition: background-color 0.2s, transform 0.2s;
+        }
+
+        .social-icons a:hover {
+            background-color: #4f46e5;
+            transform: translateY(-2px);
+        }
+
+
+        /* Right Illustration Section */
+        .right-section {
+            flex: 1;
+            background-color: #dbeafe; /* Muted soft blue background */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+            padding: 40px;
+        }
+
+        .right-section img {
+            max-width: 80%;
+            max-height: 80vh;
+            object-fit: contain;
+        }
+
+        /* Responsive Design for Mobile/Tablets */
+        @media (max-width: 900px) {
+            .container {
+                flex-direction: column-reverse; /* Put content on top for mobile */
+                height: auto;
+            }
+            .left-section {
+                padding: 60px 20px;
+            }
+            .right-section {
+                height: 40vh;
+                padding: 40px 20px;
+            }
+            .right-section img {
+                max-height: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        
+        <!-- Left Side: Form and Text -->
+        <div class="left-section">
+            <div class="content-wrapper">
+                <img src="images/logo.png" alt="Company Logo" style="width: 120px; margin-bottom: 24px;">
+                <h1>Coming Back Soon!</h1>
+                <p class="description">We're currently upgrading our site. Check back with us later.</p>
+                
+                <p class="form-title">Get Notified when we are back</p>
+                <form class="email-form" action="#" method="POST">
+                    <input type="email" placeholder="Your mail" required>
+                    <button type="submit">
+                        <i class="fa-solid fa-paper-plane"></i>
+                    </button>
+                </form>
+
+                <p class="social-title">Follow Us!</p>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/share/1CWZZpzVNi/?mibextid=wwXIfr" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/chaniru.arw?igsh=aW5yYmVtM2JtZXkz" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://wa.me/0761071584" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Right Side: Graphic Illustration -->
+        <div class="right-section">
+            <!-- Replace the src with your actual robot image file path -->
+            <img src="images/under-maintenance-page.png" alt="Under Construction Robot">
+        </div>
+
+    </div>
+
+</body>
+</html>
